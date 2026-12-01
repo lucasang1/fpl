@@ -9,6 +9,26 @@ from services.fpl import (
 )
 
 
+class LiveGameweekPointsTests(unittest.TestCase):
+    def test_projects_score_without_deducting_the_transfer_hit_again(self):
+        standings = [{"id": 1, "gameweekPoints": 40, "totalPoints": 702}]
+        entry_event_data = {
+            1: {
+                "entry_history": {"event_transfers_cost": 4},
+                "picks": [{"element": 10, "multiplier": 1}],
+            }
+        }
+
+        _apply_live_gameweek_points(
+            standings,
+            entry_event_data,
+            [{"id": 10, "stats": {"total_points": 48}}],
+        )
+
+        self.assertEqual(standings[0]["gameweekPoints"], 48)
+        self.assertEqual(standings[0]["totalPoints"], 710)
+
+
 class PlayerStatusTests(unittest.TestCase):
     def setUp(self):
         self.elements = [{"id": 10, "web_name": "Player", "team": 1}]

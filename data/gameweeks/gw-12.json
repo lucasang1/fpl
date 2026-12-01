@@ -65,7 +65,7 @@
       "name": "Gameweek 1"
     }
   ],
-  "updatedAt": "2026-12-01T19:10:27.932694+00:00",
+  "updatedAt": "2026-12-01T19:27:42.855229+00:00",
   "teamCardImage": "badge",
   "refreshPolicy": {
     "mode": "frozen",
@@ -159,8 +159,8 @@
       "rank": 5,
       "team": "Forte Ding",
       "manager": "zengxu ding",
-      "gameweekPoints": 55,
-      "totalPoints": 743,
+      "gameweekPoints": 59,
+      "totalPoints": 747,
       "url": "https://fantasy.premierleague.com/entry/712762/event/12",
       "badgeUrl": null,
       "headshotUrl": "/headshots/ding.png",
@@ -239,8 +239,8 @@
       "rank": 9,
       "team": "Hawkdown",
       "manager": "joshua praeman",
-      "gameweekPoints": 44,
-      "totalPoints": 706,
+      "gameweekPoints": 48,
+      "totalPoints": 710,
       "url": "https://fantasy.premierleague.com/entry/646370/event/12",
       "badgeUrl": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/646370/67d8866c-7b42-41e5-a384-e914bd864ce4.png",
       "headshotUrl": "/headshots/praeman.png",
@@ -422,6 +422,61 @@
       }
     },
     {
+      "name": "Praeman & Ding",
+      "members": [
+        {
+          "id": 712762,
+          "rank": 5,
+          "team": "Forte Ding",
+          "manager": "zengxu ding",
+          "gameweekPoints": 59,
+          "totalPoints": 747,
+          "url": "https://fantasy.premierleague.com/entry/712762/event/12",
+          "badgeUrl": null,
+          "headshotUrl": "/headshots/ding.png",
+          "chip": null,
+          "inPlay": 0,
+          "toStart": 0,
+          "captainStatus": null,
+          "rankMovement": {
+            "direction": "same",
+            "previousRank": 5,
+            "currentRank": 5
+          }
+        },
+        {
+          "id": 646370,
+          "rank": 9,
+          "team": "Hawkdown",
+          "manager": "joshua praeman",
+          "gameweekPoints": 48,
+          "totalPoints": 710,
+          "url": "https://fantasy.premierleague.com/entry/646370/event/12",
+          "badgeUrl": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/646370/67d8866c-7b42-41e5-a384-e914bd864ce4.png",
+          "headshotUrl": "/headshots/praeman.png",
+          "chip": null,
+          "inPlay": 0,
+          "toStart": 0,
+          "captainStatus": null,
+          "rankMovement": {
+            "direction": "decrease",
+            "previousRank": 7,
+            "currentRank": 9
+          }
+        }
+      ],
+      "gameweekPoints": 107,
+      "totalPoints": 1457,
+      "inPlay": 0,
+      "toStart": 0,
+      "rank": 4,
+      "rankMovement": {
+        "direction": "same",
+        "previousRank": 4,
+        "currentRank": 4
+      }
+    },
+    {
       "name": "Wob & Syuaib",
       "members": [
         {
@@ -469,65 +524,10 @@
       "totalPoints": 1450,
       "inPlay": 0,
       "toStart": 0,
-      "rank": 4,
-      "rankMovement": {
-        "direction": "increase",
-        "previousRank": 5,
-        "currentRank": 4
-      }
-    },
-    {
-      "name": "Praeman & Ding",
-      "members": [
-        {
-          "id": 712762,
-          "rank": 5,
-          "team": "Forte Ding",
-          "manager": "zengxu ding",
-          "gameweekPoints": 55,
-          "totalPoints": 743,
-          "url": "https://fantasy.premierleague.com/entry/712762/event/12",
-          "badgeUrl": null,
-          "headshotUrl": "/headshots/ding.png",
-          "chip": null,
-          "inPlay": 0,
-          "toStart": 0,
-          "captainStatus": null,
-          "rankMovement": {
-            "direction": "same",
-            "previousRank": 5,
-            "currentRank": 5
-          }
-        },
-        {
-          "id": 646370,
-          "rank": 9,
-          "team": "Hawkdown",
-          "manager": "joshua praeman",
-          "gameweekPoints": 44,
-          "totalPoints": 706,
-          "url": "https://fantasy.premierleague.com/entry/646370/event/12",
-          "badgeUrl": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/646370/67d8866c-7b42-41e5-a384-e914bd864ce4.png",
-          "headshotUrl": "/headshots/praeman.png",
-          "chip": null,
-          "inPlay": 0,
-          "toStart": 0,
-          "captainStatus": null,
-          "rankMovement": {
-            "direction": "decrease",
-            "previousRank": 7,
-            "currentRank": 9
-          }
-        }
-      ],
-      "gameweekPoints": 99,
-      "totalPoints": 1449,
-      "inPlay": 0,
-      "toStart": 0,
       "rank": 5,
       "rankMovement": {
-        "direction": "decrease",
-        "previousRank": 4,
+        "direction": "same",
+        "previousRank": 5,
         "currentRank": 5
       }
     }
@@ -830,15 +830,15 @@
                 "captain": false
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
                 "captain": false
               }
             ],
@@ -885,15 +885,15 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -955,11 +955,11 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
+                "name": "Forte Ding",
                 "captain": false
               },
               {
-                "name": "Forte Ding",
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -1021,15 +1021,15 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -1353,15 +1353,15 @@
                 "captain": true
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
                 "captain": false
               }
             ],
@@ -2132,16 +2132,16 @@
                 "captain": true
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": true
               },
               {
                 "name": "Swiping Fatties",
                 "captain": true
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
               }
             ],
             "benched": []
@@ -2280,10 +2280,10 @@
                 "name": "maubeefcherkii"
               },
               {
-                "name": "Swiping Fatties"
+                "name": "Forte Ding"
               },
               {
-                "name": "Forte Ding"
+                "name": "Swiping Fatties"
               }
             ]
           }
@@ -2331,11 +2331,11 @@
                 "captain": false
               },
               {
-                "name": "woballers",
+                "name": "Forte Ding",
                 "captain": false
               },
               {
-                "name": "Forte Ding",
+                "name": "woballers",
                 "captain": false
               }
             ],
@@ -2426,15 +2426,15 @@
                 "captain": false
               },
               {
+                "name": "Hawkdown",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
                 "captain": false
               }
             ],
@@ -2548,15 +2548,15 @@
                 "captain": false
               },
               {
-                "name": "woballers",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
                 "captain": false
               }
             ],
@@ -2610,19 +2610,19 @@
                 "captain": false
               },
               {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -2741,15 +2741,15 @@
                 "captain": false
               },
               {
-                "name": "woballers",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
                 "captain": false
               }
             ],
@@ -2897,16 +2897,16 @@
                 "captain": true
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": true
               },
               {
                 "name": "Swiping Fatties",
                 "captain": true
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
               }
             ],
             "benched": []
@@ -2997,10 +2997,10 @@
                 "name": "maubeefcherkii"
               },
               {
-                "name": "Swiping Fatties"
+                "name": "Forte Ding"
               },
               {
-                "name": "Forte Ding"
+                "name": "Swiping Fatties"
               }
             ]
           }
@@ -3060,11 +3060,11 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
+                "name": "Forte Ding",
                 "captain": false
               },
               {
-                "name": "Forte Ding",
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -3114,11 +3114,11 @@
                 "captain": false
               },
               {
-                "name": "woballers",
+                "name": "Forte Ding",
                 "captain": false
               },
               {
-                "name": "Forte Ding",
+                "name": "woballers",
                 "captain": false
               }
             ],
@@ -3232,15 +3232,15 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -3622,15 +3622,15 @@
                 "captain": true
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
                 "captain": false
               }
             ],
@@ -4095,15 +4095,15 @@
                 "captain": false
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
                 "captain": false
               }
             ],
@@ -4505,19 +4505,19 @@
                 "captain": false
               },
               {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -4610,15 +4610,15 @@
                 "captain": false
               },
               {
+                "name": "Hawkdown",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
                 "captain": false
               }
             ],
@@ -4712,15 +4712,15 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -4791,15 +4791,15 @@
                 "captain": true
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
                 "captain": false
               }
             ],
@@ -5154,15 +5154,15 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -5209,19 +5209,19 @@
                 "captain": false
               },
               {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -5314,15 +5314,15 @@
                 "captain": false
               },
               {
+                "name": "Hawkdown",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
                 "captain": false
               }
             ],
@@ -6023,15 +6023,15 @@
                 "captain": false
               },
               {
-                "name": "woballers",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
                 "captain": false
               }
             ],
@@ -6366,16 +6366,16 @@
                 "captain": true
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": true
               },
               {
                 "name": "Swiping Fatties",
                 "captain": true
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
               }
             ],
             "benched": []
@@ -6466,10 +6466,10 @@
                 "name": "maubeefcherkii"
               },
               {
-                "name": "Swiping Fatties"
+                "name": "Forte Ding"
               },
               {
-                "name": "Forte Ding"
+                "name": "Swiping Fatties"
               }
             ]
           }
@@ -6529,11 +6529,11 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
+                "name": "Forte Ding",
                 "captain": false
               },
               {
-                "name": "Forte Ding",
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -6583,11 +6583,11 @@
                 "captain": false
               },
               {
-                "name": "woballers",
+                "name": "Forte Ding",
                 "captain": false
               },
               {
-                "name": "Forte Ding",
+                "name": "woballers",
                 "captain": false
               }
             ],
@@ -6701,15 +6701,15 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -6752,177 +6752,7 @@
                 "captain": false
               },
               {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 346,
-          "name": "Calvert-Lewin",
-          "teamCode": 2,
-          "opponent": "COV (H)",
-          "fixtureTime": "Done",
-          "points": 7,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "goals_scored",
-                "value": 1,
-                "points": 4
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 4,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 76,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 1,
-                "points": 1,
-                "bps": 43
-              }
-            ],
-            "total": 7
-          },
-          "importance": -250.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": true
-              },
-              {
-                "name": "joshur10",
-                "captain": true
-              },
-              {
-                "name": "Forte Ding",
-                "captain": true
-              },
-              {
-                "name": "Hawkdown",
-                "captain": true
-              }
-            ],
-            "benched": []
-          }
-        }
-      ]
-    },
-    {
-      "name": "Wob & Syuaib",
-      "players": [
-        {
-          "id": 115,
-          "name": "De Cuyper",
-          "teamCode": 36,
-          "opponent": "NEW (H)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 1,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 2
-          },
-          "importance": 200.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": false
-              },
-              {
-                "name": "joshur10",
-                "captain": false
-              },
-              {
-                "name": "LUC PRIME",
-                "captain": true
-              },
-              {
-                "name": "Change Name",
-                "captain": true
-              },
-              {
-                "name": "woballers",
-                "captain": true
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": true
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 334,
-          "name": "Muharemović",
-          "teamCode": 2,
-          "opponent": "COV (H)",
-          "fixtureTime": "Done",
-          "points": 8,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 17,
-                "points": 2
-              },
-              {
-                "identifier": "clean_sheets",
-                "value": 1,
-                "points": 4
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 8
-          },
-          "importance": 175.0,
-          "teams": {
-            "started": [
-              {
-                "name": "LUC PRIME",
                 "captain": false
               },
               {
@@ -6935,1934 +6765,6 @@
               }
             ],
             "benched": []
-          }
-        },
-        {
-          "id": 504,
-          "name": "Vuskovic",
-          "teamCode": 36,
-          "opponent": "NEW (H)",
-          "fixtureTime": "Done",
-          "points": 1,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 2,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 43,
-                "points": 1
-              }
-            ],
-            "total": 1
-          },
-          "importance": 150.0,
-          "teams": {
-            "started": [
-              {
-                "name": "Change Name",
-                "captain": false
-              },
-              {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 79,
-          "name": "Evanilson",
-          "teamCode": 91,
-          "opponent": "FUL (A)",
-          "fixtureTime": "Done",
-          "points": 7,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "assists",
-                "value": 1,
-                "points": 3
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 2,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 84,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 2,
-                "points": 2,
-                "bps": 26
-              }
-            ],
-            "total": 7
-          },
-          "importance": 125.0,
-          "teams": {
-            "started": [
-              {
-                "name": "joshur10",
-                "captain": false
-              },
-              {
-                "name": "LUC PRIME",
-                "captain": false
-              },
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": false
-              },
-              {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 124,
-          "name": "Groß",
-          "teamCode": 36,
-          "opponent": "NEW (H)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 7,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 2
-          },
-          "importance": 100.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": false
-              },
-              {
-                "name": "LUC PRIME",
-                "captain": false
-              },
-              {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 572,
-          "name": "Tzolakis",
-          "teamCode": 88,
-          "opponent": "CRY (A)",
-          "fixtureTime": "Done",
-          "points": 1,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "goals_conceded",
-                "value": 2,
-                "points": -1
-              }
-            ],
-            "total": 1
-          },
-          "importance": 100.0,
-          "teams": {
-            "started": [
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 379,
-          "name": "Isak",
-          "teamCode": 14,
-          "opponent": "EVE (A)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 3,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 2
-          },
-          "importance": 75.0,
-          "teams": {
-            "started": [
-              {
-                "name": "LUC PRIME",
-                "captain": false
-              },
-              {
-                "name": "woballers",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 1,
-          "name": "Raya",
-          "teamCode": 3,
-          "opponent": "MCI (H)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "saves",
-                "value": 4,
-                "points": 1
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "goals_conceded",
-                "value": 2,
-                "points": -1
-              }
-            ],
-            "total": 2
-          },
-          "importance": 75.0,
-          "teams": {
-            "started": [
-              {
-                "name": "LUC PRIME",
-                "captain": false
-              },
-              {
-                "name": "woballers",
-                "captain": false
-              }
-            ],
-            "benched": [
-              {
-                "name": "maubeefcherkii"
-              },
-              {
-                "name": "Swiping Fatties"
-              },
-              {
-                "name": "Forte Ding"
-              }
-            ]
-          }
-        },
-        {
-          "id": 40,
-          "name": "Rogers",
-          "teamCode": 8,
-          "opponent": "NFO (A)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 3,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 2
-          },
-          "importance": 75.0,
-          "teams": {
-            "started": [
-              {
-                "name": "LUC PRIME",
-                "captain": false
-              },
-              {
-                "name": "Change Name",
-                "captain": false
-              },
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": false
-              },
-              {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 53,
-          "name": "Manzambi",
-          "teamCode": 7,
-          "opponent": "IPS (A)",
-          "fixtureTime": "Done",
-          "points": 9,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "assists",
-                "value": 1,
-                "points": 3
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 14,
-                "points": 2
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 2,
-                "points": 2,
-                "bps": 39
-              }
-            ],
-            "total": 9
-          },
-          "importance": 50.0,
-          "teams": {
-            "started": [
-              {
-                "name": "joshur10",
-                "captain": false
-              },
-              {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
-              }
-            ],
-            "benched": [
-              {
-                "name": "Swiping Fatties"
-              }
-            ]
-          }
-        },
-        {
-          "id": 279,
-          "name": "Ajayi",
-          "teamCode": 88,
-          "opponent": "CRY (A)",
-          "fixtureTime": "Done",
-          "points": 3,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 10,
-                "points": 2
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "goals_conceded",
-                "value": 2,
-                "points": -1
-              }
-            ],
-            "total": 3
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "Forte Ding"
-              }
-            ]
-          }
-        },
-        {
-          "id": 453,
-          "name": "Barnes",
-          "teamCode": 4,
-          "opponent": "BHA (A)",
-          "fixtureTime": "Done",
-          "points": 9,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "goals_scored",
-                "value": 1,
-                "points": 5
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 4,
-                "points": 0
-              },
-              {
-                "identifier": "clean_sheets",
-                "value": 1,
-                "points": 1
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 1,
-                "points": 1,
-                "bps": 23
-              }
-            ],
-            "total": 9
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "maubeefcherkii"
-              },
-              {
-                "name": "joshur10"
-              },
-              {
-                "name": "woballers"
-              },
-              {
-                "name": "Swiping Fatties"
-              }
-            ]
-          }
-        },
-        {
-          "id": 302,
-          "name": "Button",
-          "teamCode": 40,
-          "opponent": "AVL (H)",
-          "fixtureTime": "Done",
-          "points": 0,
-          "matchStatus": "Did Not Play",
-          "isLive": false,
-          "pointDetails": null,
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "Change Name"
-              }
-            ]
-          }
-        },
-        {
-          "id": 305,
-          "name": "Davis",
-          "teamCode": 40,
-          "opponent": "AVL (H)",
-          "fixtureTime": "Done",
-          "points": 9,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "goals_scored",
-                "value": 1,
-                "points": 6
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 10,
-                "points": 2
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "goals_conceded",
-                "value": 2,
-                "points": -1
-              }
-            ],
-            "total": 9
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "joshur10"
-              },
-              {
-                "name": "LUC PRIME"
-              }
-            ]
-          }
-        },
-        {
-          "id": 259,
-          "name": "Diop",
-          "teamCode": 40,
-          "opponent": "AVL (H)",
-          "fixtureTime": "Done",
-          "points": 1,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 9,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "goals_conceded",
-                "value": 2,
-                "points": -1
-              }
-            ],
-            "total": 1
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "WhoIsThisGuy?"
-              }
-            ]
-          }
-        },
-        {
-          "id": 497,
-          "name": "Dubravka",
-          "teamCode": 6,
-          "opponent": "SUN (A)",
-          "fixtureTime": "Done",
-          "points": 0,
-          "matchStatus": "Did Not Play",
-          "isLive": false,
-          "pointDetails": null,
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "LUC PRIME"
-              }
-            ]
-          }
-        },
-        {
-          "id": 569,
-          "name": "Gonzalo",
-          "teamCode": 54,
-          "opponent": "BOU (H)",
-          "fixtureTime": "Done",
-          "points": 1,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 4,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 59,
-                "points": 1
-              }
-            ],
-            "total": 1
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "Change Name"
-              }
-            ]
-          }
-        },
-        {
-          "id": 411,
-          "name": "Haaland",
-          "teamCode": 43,
-          "opponent": "ARS (A)",
-          "fixtureTime": "Done",
-          "points": 9,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "goals_scored",
-                "value": 1,
-                "points": 4
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 8,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 3,
-                "points": 3,
-                "bps": 36
-              }
-            ],
-            "total": 9
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": false
-              },
-              {
-                "name": "joshur10",
-                "captain": false
-              },
-              {
-                "name": "LUC PRIME",
-                "captain": false
-              },
-              {
-                "name": "Change Name",
-                "captain": false
-              },
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": true
-              },
-              {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
-              }
-            ],
-            "benched": [
-              {
-                "name": "Hawkdown"
-              }
-            ]
-          }
-        },
-        {
-          "id": 449,
-          "name": "Hall",
-          "teamCode": 4,
-          "opponent": "BHA (A)",
-          "fixtureTime": "Done",
-          "points": 10,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 11,
-                "points": 2
-              },
-              {
-                "identifier": "clean_sheets",
-                "value": 1,
-                "points": 4
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 2,
-                "points": 2,
-                "bps": 30
-              }
-            ],
-            "total": 10
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "WhoIsThisGuy?"
-              },
-              {
-                "name": "woballers"
-              }
-            ]
-          }
-        },
-        {
-          "id": 233,
-          "name": "Mykolenko",
-          "teamCode": 11,
-          "opponent": "LIV (H)",
-          "fixtureTime": "Done",
-          "points": 3,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 10,
-                "points": 2
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "yellow_cards",
-                "value": 1,
-                "points": -1
-              }
-            ],
-            "total": 3
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "Forte Ding"
-              }
-            ]
-          }
-        },
-        {
-          "id": 226,
-          "name": "Pickford",
-          "teamCode": 11,
-          "opponent": "LIV (H)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 2
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "joshur10"
-              }
-            ]
-          }
-        },
-        {
-          "id": 94,
-          "name": "Schade",
-          "teamCode": 94,
-          "opponent": "MUN (A)",
-          "fixtureTime": "Done",
-          "points": 6,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "goals_scored",
-                "value": 1,
-                "points": 5
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 3,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 37,
-                "points": 1
-              }
-            ],
-            "total": 6
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "woballers"
-              }
-            ]
-          }
-        },
-        {
-          "id": 290,
-          "name": "Slater",
-          "teamCode": 88,
-          "opponent": "CRY (A)",
-          "fixtureTime": "Done",
-          "points": 13,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "goals_scored",
-                "value": 1,
-                "points": 5
-              },
-              {
-                "identifier": "assists",
-                "value": 1,
-                "points": 3
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 8,
-                "points": 0
-              },
-              {
-                "identifier": "clean_sheets",
-                "value": 1,
-                "points": 1
-              },
-              {
-                "identifier": "minutes",
-                "value": 86,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 2,
-                "points": 2,
-                "bps": 40
-              }
-            ],
-            "total": 13
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "LUC PRIME"
-              },
-              {
-                "name": "Change Name"
-              },
-              {
-                "name": "WhoIsThisGuy?"
-              }
-            ]
-          }
-        },
-        {
-          "id": 229,
-          "name": "Tarkowski",
-          "teamCode": 11,
-          "opponent": "LIV (H)",
-          "fixtureTime": "Done",
-          "points": 0,
-          "matchStatus": "Did Not Play",
-          "isLive": false,
-          "pointDetails": null,
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "Hawkdown"
-              }
-            ]
-          }
-        },
-        {
-          "id": 173,
-          "name": "Thomas",
-          "teamCode": 9,
-          "opponent": "LEE (A)",
-          "fixtureTime": "Done",
-          "points": 1,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 8,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "goals_conceded",
-                "value": 3,
-                "points": -1
-              }
-            ],
-            "total": 1
-          },
-          "importance": 0.0,
-          "teams": {
-            "started": [],
-            "benched": [
-              {
-                "name": "maubeefcherkii"
-              },
-              {
-                "name": "Change Name"
-              }
-            ]
-          }
-        },
-        {
-          "id": 52,
-          "name": "Alysson",
-          "teamCode": 7,
-          "opponent": "IPS (A)",
-          "fixtureTime": "Done",
-          "points": 7,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "goals_scored",
-                "value": 1,
-                "points": 5
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 5,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 67,
-                "points": 2
-              },
-              {
-                "identifier": "yellow_cards",
-                "value": 1,
-                "points": -1
-              },
-              {
-                "identifier": "bonus",
-                "value": 1,
-                "points": 1,
-                "bps": 28
-              }
-            ],
-            "total": 7
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "Hawkdown",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 8,
-          "name": "Calafiori",
-          "teamCode": 3,
-          "opponent": "MCI (H)",
-          "fixtureTime": "Done",
-          "points": 0,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 3,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 45,
-                "points": 1
-              },
-              {
-                "identifier": "yellow_cards",
-                "value": 1,
-                "points": -1
-              }
-            ],
-            "total": 0
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "joshur10",
-                "captain": false
-              },
-              {
-                "name": "LUC PRIME",
-                "captain": false
-              },
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": false
-              },
-              {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
-                "captain": false
-              }
-            ],
-            "benched": [
-              {
-                "name": "maubeefcherkii"
-              },
-              {
-                "name": "Swiping Fatties"
-              }
-            ]
-          }
-        },
-        {
-          "id": 127,
-          "name": "Gomez",
-          "teamCode": 36,
-          "opponent": "NEW (H)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 10,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 66,
-                "points": 2
-              }
-            ],
-            "total": 2
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 391,
-          "name": "Gvardiol",
-          "teamCode": 43,
-          "opponent": "ARS (A)",
-          "fixtureTime": "Done",
-          "points": 4,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "assists",
-                "value": 1,
-                "points": 3
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 8,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "goals_conceded",
-                "value": 2,
-                "points": -1
-              }
-            ],
-            "total": 4
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 60,
-          "name": "Hill",
-          "teamCode": 91,
-          "opponent": "FUL (A)",
-          "fixtureTime": "Done",
-          "points": 4,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 15,
-                "points": 2
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 4
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "Change Name",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 512,
-          "name": "Kudus",
-          "teamCode": 6,
-          "opponent": "SUN (A)",
-          "fixtureTime": "Done",
-          "points": 3,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 8,
-                "points": 0
-              },
-              {
-                "identifier": "clean_sheets",
-                "value": 1,
-                "points": 1
-              },
-              {
-                "identifier": "minutes",
-                "value": 75,
-                "points": 2
-              }
-            ],
-            "total": 3
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "Change Name",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 250,
-          "name": "Leno",
-          "teamCode": 54,
-          "opponent": "BOU (H)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "saves",
-                "value": 4,
-                "points": 1
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "goals_conceded",
-                "value": 2,
-                "points": -1
-              }
-            ],
-            "total": 2
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "joshur10",
-                "captain": false
-              }
-            ],
-            "benched": [
-              {
-                "name": "woballers"
-              }
-            ]
-          }
-        },
-        {
-          "id": 566,
-          "name": "Silva",
-          "teamCode": 91,
-          "opponent": "FUL (A)",
-          "fixtureTime": "Done",
-          "points": 4,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 11,
-                "points": 2
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 4
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "Hawkdown",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 109,
-          "name": "Verbruggen",
-          "teamCode": 36,
-          "opponent": "NEW (H)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 2
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "Forte Ding",
-                "captain": false
-              }
-            ],
-            "benched": [
-              {
-                "name": "WhoIsThisGuy?"
-              },
-              {
-                "name": "Hawkdown"
-              }
-            ]
-          }
-        },
-        {
-          "id": 366,
-          "name": "Wirtz",
-          "teamCode": 14,
-          "opponent": "EVE (A)",
-          "fixtureTime": "Done",
-          "points": 7,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "assists",
-                "value": 1,
-                "points": 3
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 9,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 88,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 2,
-                "points": 2,
-                "bps": 32
-              }
-            ],
-            "total": 7
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "joshur10",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 15,
-          "name": "Ødegaard",
-          "teamCode": 3,
-          "opponent": "MCI (H)",
-          "fixtureTime": "Done",
-          "points": 1,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 3,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 57,
-                "points": 1
-              }
-            ],
-            "total": 1
-          },
-          "importance": -25.0,
-          "teams": {
-            "started": [
-              {
-                "name": "Hawkdown",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 330,
-          "name": "Bogle",
-          "teamCode": 2,
-          "opponent": "COV (H)",
-          "fixtureTime": "Done",
-          "points": 5,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 3,
-                "points": 0
-              },
-              {
-                "identifier": "clean_sheets",
-                "value": 1,
-                "points": 4
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "yellow_cards",
-                "value": 1,
-                "points": -1
-              }
-            ],
-            "total": 5
-          },
-          "importance": -50.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 31,
-          "name": "Konsa",
-          "teamCode": 3,
-          "opponent": "MCI (H)",
-          "fixtureTime": "Done",
-          "points": 1,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 6,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "goals_conceded",
-                "value": 2,
-                "points": -1
-              }
-            ],
-            "total": 1
-          },
-          "importance": -50.0,
-          "teams": {
-            "started": [
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
-                "captain": false
-              }
-            ],
-            "benched": [
-              {
-                "name": "joshur10"
-              }
-            ]
-          }
-        },
-        {
-          "id": 166,
-          "name": "N.Jackson",
-          "teamCode": 7,
-          "opponent": "IPS (A)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 5,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 82,
-                "points": 2
-              }
-            ],
-            "total": 2
-          },
-          "importance": -50.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": false
-              },
-              {
-                "name": "Change Name",
-                "captain": false
-              },
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 112,
-          "name": "Van Hecke",
-          "teamCode": 6,
-          "opponent": "SUN (A)",
-          "fixtureTime": "Done",
-          "points": 7,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 9,
-                "points": 0
-              },
-              {
-                "identifier": "clean_sheets",
-                "value": 1,
-                "points": 4
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 1,
-                "points": 1,
-                "bps": 29
-              }
-            ],
-            "total": 7
-          },
-          "importance": -50.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": false
-              },
-              {
-                "name": "joshur10",
-                "captain": false
-              },
-              {
-                "name": "LUC PRIME",
-                "captain": false
-              },
-              {
-                "name": "Change Name",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 480,
-          "name": "Gibbs-White",
-          "teamCode": 17,
-          "opponent": "CHE (H)",
-          "fixtureTime": "Done",
-          "points": 13,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "goals_scored",
-                "value": 2,
-                "points": 10
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 4,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 1,
-                "points": 1,
-                "bps": 39
-              }
-            ],
-            "total": 13
-          },
-          "importance": -75.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": false
-              },
-              {
-                "name": "Change Name",
-                "captain": false
-              }
-            ],
-            "benched": [
-              {
-                "name": "LUC PRIME"
-              }
-            ]
-          }
-        },
-        {
-          "id": 68,
-          "name": "Tavernier",
-          "teamCode": 91,
-          "opponent": "FUL (A)",
-          "fixtureTime": "Done",
-          "points": 10,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "goals_scored",
-                "value": 1,
-                "points": 5
-              },
-              {
-                "identifier": "defensive_contribution",
-                "value": 5,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              },
-              {
-                "identifier": "bonus",
-                "value": 3,
-                "points": 3,
-                "bps": 38
-              }
-            ],
-            "total": 10
-          },
-          "importance": -75.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": false
-              },
-              {
-                "name": "joshur10",
-                "captain": false
-              },
-              {
-                "name": "LUC PRIME",
-                "captain": false
-              },
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 496,
-          "name": "Kinsky",
-          "teamCode": 6,
-          "opponent": "SUN (A)",
-          "fixtureTime": "Done",
-          "points": 6,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "clean_sheets",
-                "value": 1,
-                "points": 4
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 6
-          },
-          "importance": -125.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": false
-              },
-              {
-                "name": "Change Name",
-                "captain": false
-              },
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
-                "captain": false
-              }
-            ],
-            "benched": []
-          }
-        },
-        {
-          "id": 154,
-          "name": "Palmer",
-          "teamCode": 8,
-          "opponent": "NFO (A)",
-          "fixtureTime": "Done",
-          "points": 2,
-          "matchStatus": null,
-          "isLive": false,
-          "pointDetails": {
-            "rows": [
-              {
-                "identifier": "defensive_contribution",
-                "value": 6,
-                "points": 0
-              },
-              {
-                "identifier": "minutes",
-                "value": 90,
-                "points": 2
-              }
-            ],
-            "total": 2
-          },
-          "importance": -125.0,
-          "teams": {
-            "started": [
-              {
-                "name": "maubeefcherkii",
-                "captain": false
-              },
-              {
-                "name": "joshur10",
-                "captain": false
-              },
-              {
-                "name": "Change Name",
-                "captain": false
-              },
-              {
-                "name": "WhoIsThisGuy?",
-                "captain": false
-              }
-            ],
-            "benched": [
-              {
-                "name": "Forte Ding"
-              },
-              {
-                "name": "Hawkdown"
-              }
-            ]
           }
         },
         {
@@ -9082,15 +6984,15 @@
                 "captain": false
               },
               {
-                "name": "woballers",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
                 "captain": false
               }
             ],
@@ -9299,15 +7201,15 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -9354,19 +7256,19 @@
                 "captain": false
               },
               {
-                "name": "woballers",
-                "captain": false
-              },
-              {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -9416,11 +7318,11 @@
                 "captain": false
               },
               {
-                "name": "woballers",
+                "name": "Forte Ding",
                 "captain": false
               },
               {
-                "name": "Forte Ding",
+                "name": "woballers",
                 "captain": false
               }
             ],
@@ -9486,15 +7388,15 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
                 "name": "Forte Ding",
                 "captain": false
               },
               {
                 "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -9533,15 +7435,15 @@
                 "captain": false
               },
               {
+                "name": "Hawkdown",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Hawkdown",
                 "captain": false
               }
             ],
@@ -10202,15 +8104,15 @@
                 "captain": false
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
                 "captain": false
               }
             ],
@@ -10592,10 +8494,10 @@
                 "name": "maubeefcherkii"
               },
               {
-                "name": "Swiping Fatties"
+                "name": "Forte Ding"
               },
               {
-                "name": "Forte Ding"
+                "name": "Swiping Fatties"
               }
             ]
           }
@@ -10655,11 +8557,11 @@
                 "captain": false
               },
               {
-                "name": "Swiping Fatties",
+                "name": "Forte Ding",
                 "captain": false
               },
               {
-                "name": "Forte Ding",
+                "name": "Swiping Fatties",
                 "captain": false
               }
             ],
@@ -10889,15 +8791,15 @@
                 "captain": true
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": false
               },
               {
                 "name": "Swiping Fatties",
-                "captain": false
-              },
-              {
-                "name": "Forte Ding",
                 "captain": false
               }
             ],
@@ -11006,16 +8908,2114 @@
                 "captain": true
               },
               {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
                 "name": "woballers",
                 "captain": true
               },
               {
                 "name": "Swiping Fatties",
                 "captain": true
+              }
+            ],
+            "benched": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wob & Syuaib",
+      "players": [
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "teamCode": 36,
+          "opponent": "NEW (H)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 1,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 2
+          },
+          "importance": 200.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": false
+              },
+              {
+                "name": "joshur10",
+                "captain": false
+              },
+              {
+                "name": "LUC PRIME",
+                "captain": true
+              },
+              {
+                "name": "Change Name",
+                "captain": true
               },
               {
                 "name": "Forte Ding",
                 "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": true
+              },
+              {
+                "name": "Swiping Fatties",
+                "captain": true
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 334,
+          "name": "Muharemović",
+          "teamCode": 2,
+          "opponent": "COV (H)",
+          "fixtureTime": "Done",
+          "points": 8,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 17,
+                "points": 2
+              },
+              {
+                "identifier": "clean_sheets",
+                "value": 1,
+                "points": 4
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 8
+          },
+          "importance": 175.0,
+          "teams": {
+            "started": [
+              {
+                "name": "LUC PRIME",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 504,
+          "name": "Vuskovic",
+          "teamCode": 36,
+          "opponent": "NEW (H)",
+          "fixtureTime": "Done",
+          "points": 1,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 2,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 43,
+                "points": 1
+              }
+            ],
+            "total": 1
+          },
+          "importance": 150.0,
+          "teams": {
+            "started": [
+              {
+                "name": "Change Name",
+                "captain": false
+              },
+              {
+                "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 79,
+          "name": "Evanilson",
+          "teamCode": 91,
+          "opponent": "FUL (A)",
+          "fixtureTime": "Done",
+          "points": 7,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "assists",
+                "value": 1,
+                "points": 3
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 2,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 84,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 2,
+                "points": 2,
+                "bps": 26
+              }
+            ],
+            "total": 7
+          },
+          "importance": 125.0,
+          "teams": {
+            "started": [
+              {
+                "name": "joshur10",
+                "captain": false
+              },
+              {
+                "name": "LUC PRIME",
+                "captain": false
+              },
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "teamCode": 36,
+          "opponent": "NEW (H)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 7,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 2
+          },
+          "importance": 100.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": false
+              },
+              {
+                "name": "LUC PRIME",
+                "captain": false
+              },
+              {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "teamCode": 88,
+          "opponent": "CRY (A)",
+          "fixtureTime": "Done",
+          "points": 1,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "goals_conceded",
+                "value": 2,
+                "points": -1
+              }
+            ],
+            "total": 1
+          },
+          "importance": 100.0,
+          "teams": {
+            "started": [
+              {
+                "name": "Swiping Fatties",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 379,
+          "name": "Isak",
+          "teamCode": 14,
+          "opponent": "EVE (A)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 3,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 2
+          },
+          "importance": 75.0,
+          "teams": {
+            "started": [
+              {
+                "name": "LUC PRIME",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 1,
+          "name": "Raya",
+          "teamCode": 3,
+          "opponent": "MCI (H)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "saves",
+                "value": 4,
+                "points": 1
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "goals_conceded",
+                "value": 2,
+                "points": -1
+              }
+            ],
+            "total": 2
+          },
+          "importance": 75.0,
+          "teams": {
+            "started": [
+              {
+                "name": "LUC PRIME",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              }
+            ],
+            "benched": [
+              {
+                "name": "maubeefcherkii"
+              },
+              {
+                "name": "Forte Ding"
+              },
+              {
+                "name": "Swiping Fatties"
+              }
+            ]
+          }
+        },
+        {
+          "id": 40,
+          "name": "Rogers",
+          "teamCode": 8,
+          "opponent": "NFO (A)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 3,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 2
+          },
+          "importance": 75.0,
+          "teams": {
+            "started": [
+              {
+                "name": "LUC PRIME",
+                "captain": false
+              },
+              {
+                "name": "Change Name",
+                "captain": false
+              },
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": false
+              },
+              {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
+                "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 53,
+          "name": "Manzambi",
+          "teamCode": 7,
+          "opponent": "IPS (A)",
+          "fixtureTime": "Done",
+          "points": 9,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "assists",
+                "value": 1,
+                "points": 3
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 14,
+                "points": 2
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 2,
+                "points": 2,
+                "bps": 39
+              }
+            ],
+            "total": 9
+          },
+          "importance": 50.0,
+          "teams": {
+            "started": [
+              {
+                "name": "joshur10",
+                "captain": false
+              },
+              {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              }
+            ],
+            "benched": [
+              {
+                "name": "Swiping Fatties"
+              }
+            ]
+          }
+        },
+        {
+          "id": 279,
+          "name": "Ajayi",
+          "teamCode": 88,
+          "opponent": "CRY (A)",
+          "fixtureTime": "Done",
+          "points": 3,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 10,
+                "points": 2
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "goals_conceded",
+                "value": 2,
+                "points": -1
+              }
+            ],
+            "total": 3
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "Forte Ding"
+              }
+            ]
+          }
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "teamCode": 4,
+          "opponent": "BHA (A)",
+          "fixtureTime": "Done",
+          "points": 9,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "goals_scored",
+                "value": 1,
+                "points": 5
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 4,
+                "points": 0
+              },
+              {
+                "identifier": "clean_sheets",
+                "value": 1,
+                "points": 1
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 1,
+                "points": 1,
+                "bps": 23
+              }
+            ],
+            "total": 9
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "maubeefcherkii"
+              },
+              {
+                "name": "joshur10"
+              },
+              {
+                "name": "woballers"
+              },
+              {
+                "name": "Swiping Fatties"
+              }
+            ]
+          }
+        },
+        {
+          "id": 302,
+          "name": "Button",
+          "teamCode": 40,
+          "opponent": "AVL (H)",
+          "fixtureTime": "Done",
+          "points": 0,
+          "matchStatus": "Did Not Play",
+          "isLive": false,
+          "pointDetails": null,
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "Change Name"
+              }
+            ]
+          }
+        },
+        {
+          "id": 305,
+          "name": "Davis",
+          "teamCode": 40,
+          "opponent": "AVL (H)",
+          "fixtureTime": "Done",
+          "points": 9,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "goals_scored",
+                "value": 1,
+                "points": 6
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 10,
+                "points": 2
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "goals_conceded",
+                "value": 2,
+                "points": -1
+              }
+            ],
+            "total": 9
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "joshur10"
+              },
+              {
+                "name": "LUC PRIME"
+              }
+            ]
+          }
+        },
+        {
+          "id": 259,
+          "name": "Diop",
+          "teamCode": 40,
+          "opponent": "AVL (H)",
+          "fixtureTime": "Done",
+          "points": 1,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 9,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "goals_conceded",
+                "value": 2,
+                "points": -1
+              }
+            ],
+            "total": 1
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "WhoIsThisGuy?"
+              }
+            ]
+          }
+        },
+        {
+          "id": 497,
+          "name": "Dubravka",
+          "teamCode": 6,
+          "opponent": "SUN (A)",
+          "fixtureTime": "Done",
+          "points": 0,
+          "matchStatus": "Did Not Play",
+          "isLive": false,
+          "pointDetails": null,
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "LUC PRIME"
+              }
+            ]
+          }
+        },
+        {
+          "id": 569,
+          "name": "Gonzalo",
+          "teamCode": 54,
+          "opponent": "BOU (H)",
+          "fixtureTime": "Done",
+          "points": 1,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 4,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 59,
+                "points": 1
+              }
+            ],
+            "total": 1
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "Change Name"
+              }
+            ]
+          }
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "teamCode": 43,
+          "opponent": "ARS (A)",
+          "fixtureTime": "Done",
+          "points": 9,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "goals_scored",
+                "value": 1,
+                "points": 4
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 8,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 3,
+                "points": 3,
+                "bps": 36
+              }
+            ],
+            "total": 9
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": false
+              },
+              {
+                "name": "joshur10",
+                "captain": false
+              },
+              {
+                "name": "LUC PRIME",
+                "captain": false
+              },
+              {
+                "name": "Change Name",
+                "captain": false
+              },
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": true
+              },
+              {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
+                "captain": false
+              }
+            ],
+            "benched": [
+              {
+                "name": "Hawkdown"
+              }
+            ]
+          }
+        },
+        {
+          "id": 449,
+          "name": "Hall",
+          "teamCode": 4,
+          "opponent": "BHA (A)",
+          "fixtureTime": "Done",
+          "points": 10,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 11,
+                "points": 2
+              },
+              {
+                "identifier": "clean_sheets",
+                "value": 1,
+                "points": 4
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 2,
+                "points": 2,
+                "bps": 30
+              }
+            ],
+            "total": 10
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "WhoIsThisGuy?"
+              },
+              {
+                "name": "woballers"
+              }
+            ]
+          }
+        },
+        {
+          "id": 233,
+          "name": "Mykolenko",
+          "teamCode": 11,
+          "opponent": "LIV (H)",
+          "fixtureTime": "Done",
+          "points": 3,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 10,
+                "points": 2
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "yellow_cards",
+                "value": 1,
+                "points": -1
+              }
+            ],
+            "total": 3
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "Forte Ding"
+              }
+            ]
+          }
+        },
+        {
+          "id": 226,
+          "name": "Pickford",
+          "teamCode": 11,
+          "opponent": "LIV (H)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 2
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "joshur10"
+              }
+            ]
+          }
+        },
+        {
+          "id": 94,
+          "name": "Schade",
+          "teamCode": 94,
+          "opponent": "MUN (A)",
+          "fixtureTime": "Done",
+          "points": 6,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "goals_scored",
+                "value": 1,
+                "points": 5
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 3,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 37,
+                "points": 1
+              }
+            ],
+            "total": 6
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "woballers"
+              }
+            ]
+          }
+        },
+        {
+          "id": 290,
+          "name": "Slater",
+          "teamCode": 88,
+          "opponent": "CRY (A)",
+          "fixtureTime": "Done",
+          "points": 13,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "goals_scored",
+                "value": 1,
+                "points": 5
+              },
+              {
+                "identifier": "assists",
+                "value": 1,
+                "points": 3
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 8,
+                "points": 0
+              },
+              {
+                "identifier": "clean_sheets",
+                "value": 1,
+                "points": 1
+              },
+              {
+                "identifier": "minutes",
+                "value": 86,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 2,
+                "points": 2,
+                "bps": 40
+              }
+            ],
+            "total": 13
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "LUC PRIME"
+              },
+              {
+                "name": "Change Name"
+              },
+              {
+                "name": "WhoIsThisGuy?"
+              }
+            ]
+          }
+        },
+        {
+          "id": 229,
+          "name": "Tarkowski",
+          "teamCode": 11,
+          "opponent": "LIV (H)",
+          "fixtureTime": "Done",
+          "points": 0,
+          "matchStatus": "Did Not Play",
+          "isLive": false,
+          "pointDetails": null,
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "Hawkdown"
+              }
+            ]
+          }
+        },
+        {
+          "id": 173,
+          "name": "Thomas",
+          "teamCode": 9,
+          "opponent": "LEE (A)",
+          "fixtureTime": "Done",
+          "points": 1,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 8,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "goals_conceded",
+                "value": 3,
+                "points": -1
+              }
+            ],
+            "total": 1
+          },
+          "importance": 0.0,
+          "teams": {
+            "started": [],
+            "benched": [
+              {
+                "name": "maubeefcherkii"
+              },
+              {
+                "name": "Change Name"
+              }
+            ]
+          }
+        },
+        {
+          "id": 52,
+          "name": "Alysson",
+          "teamCode": 7,
+          "opponent": "IPS (A)",
+          "fixtureTime": "Done",
+          "points": 7,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "goals_scored",
+                "value": 1,
+                "points": 5
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 5,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 67,
+                "points": 2
+              },
+              {
+                "identifier": "yellow_cards",
+                "value": 1,
+                "points": -1
+              },
+              {
+                "identifier": "bonus",
+                "value": 1,
+                "points": 1,
+                "bps": 28
+              }
+            ],
+            "total": 7
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "Hawkdown",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 8,
+          "name": "Calafiori",
+          "teamCode": 3,
+          "opponent": "MCI (H)",
+          "fixtureTime": "Done",
+          "points": 0,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 3,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 45,
+                "points": 1
+              },
+              {
+                "identifier": "yellow_cards",
+                "value": 1,
+                "points": -1
+              }
+            ],
+            "total": 0
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "joshur10",
+                "captain": false
+              },
+              {
+                "name": "LUC PRIME",
+                "captain": false
+              },
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": false
+              },
+              {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
+                "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "woballers",
+                "captain": false
+              }
+            ],
+            "benched": [
+              {
+                "name": "maubeefcherkii"
+              },
+              {
+                "name": "Swiping Fatties"
+              }
+            ]
+          }
+        },
+        {
+          "id": 127,
+          "name": "Gomez",
+          "teamCode": 36,
+          "opponent": "NEW (H)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 10,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 66,
+                "points": 2
+              }
+            ],
+            "total": 2
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 391,
+          "name": "Gvardiol",
+          "teamCode": 43,
+          "opponent": "ARS (A)",
+          "fixtureTime": "Done",
+          "points": 4,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "assists",
+                "value": 1,
+                "points": 3
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 8,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "goals_conceded",
+                "value": 2,
+                "points": -1
+              }
+            ],
+            "total": 4
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 60,
+          "name": "Hill",
+          "teamCode": 91,
+          "opponent": "FUL (A)",
+          "fixtureTime": "Done",
+          "points": 4,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 15,
+                "points": 2
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 4
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "Change Name",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 512,
+          "name": "Kudus",
+          "teamCode": 6,
+          "opponent": "SUN (A)",
+          "fixtureTime": "Done",
+          "points": 3,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 8,
+                "points": 0
+              },
+              {
+                "identifier": "clean_sheets",
+                "value": 1,
+                "points": 1
+              },
+              {
+                "identifier": "minutes",
+                "value": 75,
+                "points": 2
+              }
+            ],
+            "total": 3
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "Change Name",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 250,
+          "name": "Leno",
+          "teamCode": 54,
+          "opponent": "BOU (H)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "saves",
+                "value": 4,
+                "points": 1
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "goals_conceded",
+                "value": 2,
+                "points": -1
+              }
+            ],
+            "total": 2
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "joshur10",
+                "captain": false
+              }
+            ],
+            "benched": [
+              {
+                "name": "woballers"
+              }
+            ]
+          }
+        },
+        {
+          "id": 566,
+          "name": "Silva",
+          "teamCode": 91,
+          "opponent": "FUL (A)",
+          "fixtureTime": "Done",
+          "points": 4,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 11,
+                "points": 2
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 4
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "Hawkdown",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 109,
+          "name": "Verbruggen",
+          "teamCode": 36,
+          "opponent": "NEW (H)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 2
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "Forte Ding",
+                "captain": false
+              }
+            ],
+            "benched": [
+              {
+                "name": "WhoIsThisGuy?"
+              },
+              {
+                "name": "Hawkdown"
+              }
+            ]
+          }
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "teamCode": 14,
+          "opponent": "EVE (A)",
+          "fixtureTime": "Done",
+          "points": 7,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "assists",
+                "value": 1,
+                "points": 3
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 9,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 88,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 2,
+                "points": 2,
+                "bps": 32
+              }
+            ],
+            "total": 7
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "joshur10",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 15,
+          "name": "Ødegaard",
+          "teamCode": 3,
+          "opponent": "MCI (H)",
+          "fixtureTime": "Done",
+          "points": 1,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 3,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 57,
+                "points": 1
+              }
+            ],
+            "total": 1
+          },
+          "importance": -25.0,
+          "teams": {
+            "started": [
+              {
+                "name": "Hawkdown",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 330,
+          "name": "Bogle",
+          "teamCode": 2,
+          "opponent": "COV (H)",
+          "fixtureTime": "Done",
+          "points": 5,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 3,
+                "points": 0
+              },
+              {
+                "identifier": "clean_sheets",
+                "value": 1,
+                "points": 4
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "yellow_cards",
+                "value": 1,
+                "points": -1
+              }
+            ],
+            "total": 5
+          },
+          "importance": -50.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 31,
+          "name": "Konsa",
+          "teamCode": 3,
+          "opponent": "MCI (H)",
+          "fixtureTime": "Done",
+          "points": 1,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 6,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "goals_conceded",
+                "value": 2,
+                "points": -1
+              }
+            ],
+            "total": 1
+          },
+          "importance": -50.0,
+          "teams": {
+            "started": [
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": false
+              },
+              {
+                "name": "Hawkdown",
+                "captain": false
+              }
+            ],
+            "benched": [
+              {
+                "name": "joshur10"
+              }
+            ]
+          }
+        },
+        {
+          "id": 166,
+          "name": "N.Jackson",
+          "teamCode": 7,
+          "opponent": "IPS (A)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 5,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 82,
+                "points": 2
+              }
+            ],
+            "total": 2
+          },
+          "importance": -50.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": false
+              },
+              {
+                "name": "Change Name",
+                "captain": false
+              },
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": false
+              },
+              {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
+                "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 112,
+          "name": "Van Hecke",
+          "teamCode": 6,
+          "opponent": "SUN (A)",
+          "fixtureTime": "Done",
+          "points": 7,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 9,
+                "points": 0
+              },
+              {
+                "identifier": "clean_sheets",
+                "value": 1,
+                "points": 4
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 1,
+                "points": 1,
+                "bps": 29
+              }
+            ],
+            "total": 7
+          },
+          "importance": -50.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": false
+              },
+              {
+                "name": "joshur10",
+                "captain": false
+              },
+              {
+                "name": "LUC PRIME",
+                "captain": false
+              },
+              {
+                "name": "Change Name",
+                "captain": false
+              },
+              {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 480,
+          "name": "Gibbs-White",
+          "teamCode": 17,
+          "opponent": "CHE (H)",
+          "fixtureTime": "Done",
+          "points": 13,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "goals_scored",
+                "value": 2,
+                "points": 10
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 4,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 1,
+                "points": 1,
+                "bps": 39
+              }
+            ],
+            "total": 13
+          },
+          "importance": -75.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": false
+              },
+              {
+                "name": "Change Name",
+                "captain": false
+              }
+            ],
+            "benched": [
+              {
+                "name": "LUC PRIME"
+              }
+            ]
+          }
+        },
+        {
+          "id": 68,
+          "name": "Tavernier",
+          "teamCode": 91,
+          "opponent": "FUL (A)",
+          "fixtureTime": "Done",
+          "points": 10,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "goals_scored",
+                "value": 1,
+                "points": 5
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 5,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 3,
+                "points": 3,
+                "bps": 38
+              }
+            ],
+            "total": 10
+          },
+          "importance": -75.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": false
+              },
+              {
+                "name": "joshur10",
+                "captain": false
+              },
+              {
+                "name": "LUC PRIME",
+                "captain": false
+              },
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": false
+              },
+              {
+                "name": "Forte Ding",
+                "captain": false
+              },
+              {
+                "name": "Hawkdown",
+                "captain": false
+              },
+              {
+                "name": "Swiping Fatties",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 496,
+          "name": "Kinsky",
+          "teamCode": 6,
+          "opponent": "SUN (A)",
+          "fixtureTime": "Done",
+          "points": 6,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "clean_sheets",
+                "value": 1,
+                "points": 4
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 6
+          },
+          "importance": -125.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": false
+              },
+              {
+                "name": "Change Name",
+                "captain": false
+              },
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": false
+              },
+              {
+                "name": "Hawkdown",
+                "captain": false
+              }
+            ],
+            "benched": []
+          }
+        },
+        {
+          "id": 154,
+          "name": "Palmer",
+          "teamCode": 8,
+          "opponent": "NFO (A)",
+          "fixtureTime": "Done",
+          "points": 2,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "defensive_contribution",
+                "value": 6,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 90,
+                "points": 2
+              }
+            ],
+            "total": 2
+          },
+          "importance": -125.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": false
+              },
+              {
+                "name": "joshur10",
+                "captain": false
+              },
+              {
+                "name": "Change Name",
+                "captain": false
+              },
+              {
+                "name": "WhoIsThisGuy?",
+                "captain": false
+              }
+            ],
+            "benched": [
+              {
+                "name": "Forte Ding"
+              },
+              {
+                "name": "Hawkdown"
+              }
+            ]
+          }
+        },
+        {
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "teamCode": 2,
+          "opponent": "COV (H)",
+          "fixtureTime": "Done",
+          "points": 7,
+          "matchStatus": null,
+          "isLive": false,
+          "pointDetails": {
+            "rows": [
+              {
+                "identifier": "goals_scored",
+                "value": 1,
+                "points": 4
+              },
+              {
+                "identifier": "defensive_contribution",
+                "value": 4,
+                "points": 0
+              },
+              {
+                "identifier": "minutes",
+                "value": 76,
+                "points": 2
+              },
+              {
+                "identifier": "bonus",
+                "value": 1,
+                "points": 1,
+                "bps": 43
+              }
+            ],
+            "total": 7
+          },
+          "importance": -250.0,
+          "teams": {
+            "started": [
+              {
+                "name": "maubeefcherkii",
+                "captain": true
+              },
+              {
+                "name": "joshur10",
+                "captain": true
+              },
+              {
+                "name": "Forte Ding",
+                "captain": true
+              },
+              {
+                "name": "Hawkdown",
+                "captain": true
               }
             ],
             "benched": []
@@ -14958,8 +14958,8 @@
       "id": 712762,
       "team": "Forte Ding",
       "manager": "zengxu ding",
-      "gameweekPoints": 55,
-      "totalPoints": 743,
+      "gameweekPoints": 59,
+      "totalPoints": 747,
       "transfersMade": 2,
       "netChanges": 2,
       "bankedFTs": 0,
@@ -18914,8 +18914,8 @@
       "id": 646370,
       "team": "Hawkdown",
       "manager": "joshua praeman",
-      "gameweekPoints": 44,
-      "totalPoints": 706,
+      "gameweekPoints": 48,
+      "totalPoints": 710,
       "transfersMade": 2,
       "netChanges": 2,
       "bankedFTs": 0,

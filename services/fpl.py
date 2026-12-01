@@ -1199,15 +1199,14 @@ def _apply_live_gameweek_points(
     for team in standings:
         entry_id = team["id"]
         event_data = entry_event_data.get(entry_id, {})
-        transfer_cost = event_data.get("entry_history", {}).get("event_transfers_cost", 0)
-        live_sum = sum(
+        live_gw_points = sum(
             live_points.get(pick["element"], 0) * pick.get("multiplier", 0)
             for pick in event_data.get("picks", [])
         )
-        live_gw_points = live_sum - transfer_cost
         prev_gw = team["gameweekPoints"] if isinstance(team["gameweekPoints"], int | float) else 0
         team["gameweekPoints"] = live_gw_points
         if isinstance(team["totalPoints"], int | float):
+            # FPL's overall total already accounts for transfer hits.
             team["totalPoints"] = team["totalPoints"] - prev_gw + live_gw_points
 
 
@@ -1650,9 +1649,10 @@ def fetch_standings(
         bootstrap["elements"],
         fixtures,
     )
-    _apply_live_gameweek_points(
-        standings, effective_entry_event_data, live.get("elements", [])
-    )
+    if not gameweek.get("data_checked", gameweek.get("finished")):
+        _apply_live_gameweek_points(
+            standings, effective_entry_event_data, live.get("elements", [])
+        )
     _sort_and_rank_standings(standings)
     pairs = _format_pairs(standings, pairings)
     duo_importance = _format_duo_importance(

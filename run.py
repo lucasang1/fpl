@@ -5,7 +5,8 @@ from functools import partial
 from threading import Lock
 from urllib.parse import parse_qs, urlsplit
 
-from config import PORT, PUBLIC_DIR
+from config import LEAGUE_ID, PORT, PUBLIC_DIR, TEAM_CARD_IMAGE
+from services import shared_cache
 from services.fpl import fetch_standings
 
 DEFAULT_CACHE_SECONDS = 30
@@ -36,6 +37,14 @@ def _parse_event(query: dict[str, list[str]]) -> int | None:
 
 
 def get_standings(*, force: bool = False, gameweek_id: int | None = None) -> dict:
+    if shared_cache.configured():
+        return shared_cache.get_or_fetch(
+            f"fpl:v1:{LEAGUE_ID}:{TEAM_CARD_IMAGE}:{gameweek_id or 'current'}",
+            lambda: fetch_standings(gameweek_id=gameweek_id, read_snapshot=not force),
+            _cache_seconds,
+            force=force,
+        )
+
     with _cache_lock:
         cached = _cache.get(gameweek_id)
         if cached and not force:

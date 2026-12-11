@@ -43,6 +43,8 @@ variables when needed.
 | `PORT` | `8000` | Local HTTP server port. |
 | `FPL_TEAM_CARD_IMAGE` | `badge` | Use `badge` for FPL club badges or `headshot` for local manager images. |
 | `FPL_GAMEWEEK_SNAPSHOT_DIR` | `data/gameweeks` | Directory used to read/write completed gameweek snapshots. |
+| `UPSTASH_REDIS_REST_URL` | Unset | Enable shared caching with an Upstash Redis REST endpoint. |
+| `UPSTASH_REDIS_REST_TOKEN` | Unset | Server-only Redis token; required when the URL is set. |
 
 Pairings and local headshot paths are configured in `config.py`.
 
@@ -85,7 +87,7 @@ GET /api/standings
 Optional query parameters:
 
 - `event=<gameweek>` returns a specific available gameweek.
-- `refresh=1` bypasses the in-process cache and ignores saved snapshots for
+- `refresh=1` bypasses the response cache and ignores saved snapshots for
   that request.
 
 The response includes league metadata, the selected gameweek, available
@@ -106,6 +108,19 @@ Live gameweeks advertise a `refreshPolicy`:
 
 The local server also keeps an in-memory cache per selected gameweek, using the
 same refresh policy to choose its cache duration.
+
+For caching across Vercel instances and phones, connect an Upstash Redis database
+and set both `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` in the Vercel
+project environment, then redeploy. No Python package is required. The shared
+cache reuses live data for 20 seconds, settling data for 120 seconds, and frozen
+data for one hour. A Redis lock makes simultaneous requests wait for the same
+refresh. If Redis is configured but unavailable, requests fail rather than
+starting duplicate FPL fetches. Without Redis configuration, the existing local
+in-memory cache is used.
+
+Returning to a visible tab waits out the remaining polling interval when its
+data is still fresh; otherwise it requests standings from the server, which
+reuses the shared result if available. Frozen tabs still do not poll.
 
 ## Deploy To Vercel
 

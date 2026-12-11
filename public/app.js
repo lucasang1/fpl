@@ -423,14 +423,14 @@ function clearStandingsRefresh() {
   standingsRefreshTimer = undefined;
 }
 
-function scheduleStandingsRefresh() {
+function scheduleStandingsRefresh(delayMs) {
   clearStandingsRefresh();
   const pollMs = getStandingsPollMs();
   if (!pollMs || document.visibilityState === "hidden") return;
 
   standingsRefreshTimer = setTimeout(() => {
     loadStandings(false, { quiet: true });
-  }, pollMs);
+  }, delayMs ?? pollMs);
 }
 
 function animateRefreshIcon() {
@@ -513,7 +513,7 @@ function refreshStandingsAfterResume() {
     return;
   }
 
-  scheduleStandingsRefresh();
+  scheduleStandingsRefresh(Math.max(0, pollMs - (Date.now() - lastFetchAt)));
 }
 
 function syncOwnershipHeight() {
@@ -1994,7 +1994,7 @@ setMobileTab(activeMobileTab, { scroll: false });
 const initialStandingsSnapshot = getStandingsSnapshot();
 if (canUseFrozenSnapshot(initialStandingsSnapshot)) {
   renderStandings(initialStandingsSnapshot, { saveSnapshot: false });
-  loadStandings(true, { quiet: true });
+  loadStandings(false, { quiet: true });
 } else {
-  loadStandings(true);
+  loadStandings(false);
 }

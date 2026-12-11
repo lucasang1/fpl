@@ -1199,15 +1199,19 @@ def _apply_live_gameweek_points(
     for team in standings:
         entry_id = team["id"]
         event_data = entry_event_data.get(entry_id, {})
+        entry_history = event_data.get("entry_history", {})
+        transfer_cost = entry_history.get("event_transfers_cost", 0)
         live_gw_points = sum(
             live_points.get(pick["element"], 0) * pick.get("multiplier", 0)
             for pick in event_data.get("picks", [])
         )
         prev_gw = team["gameweekPoints"] if isinstance(team["gameweekPoints"], int | float) else 0
-        team["gameweekPoints"] = live_gw_points
+        api_gw_points = entry_history.get("points", prev_gw + transfer_cost)
+        team["gameweekPoints"] = live_gw_points - transfer_cost
         if isinstance(team["totalPoints"], int | float):
             # FPL's overall total already accounts for transfer hits.
-            team["totalPoints"] = team["totalPoints"] - prev_gw + live_gw_points
+            api_total = entry_history.get("total_points", team["totalPoints"])
+            team["totalPoints"] = api_total - api_gw_points + live_gw_points
 
 
 def _format_standings(
@@ -1232,6 +1236,8 @@ def _format_standings(
         gameweek_points = entry_history.get(
             "points", entry["event_total"] if is_ranked else "—"
         )
+        if isinstance(gameweek_points, int | float):
+            gameweek_points -= entry_history.get("event_transfers_cost", 0)
         total_points = entry_history.get(
             "total_points", entry["total"] if is_ranked else "—"
         )

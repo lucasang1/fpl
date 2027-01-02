@@ -114,9 +114,20 @@ and set both `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` in the Verc
 project environment, then redeploy. No Python package is required. The shared
 cache reuses live data for 20 seconds, settling data for 120 seconds, and frozen
 data for one hour. A Redis lock makes simultaneous requests wait for the same
-refresh. If Redis is configured but unavailable, requests fail rather than
-starting duplicate FPL fetches. Without Redis configuration, the existing local
-in-memory cache is used.
+refresh. Each team's profile, picks, transfers, and chip history are cached
+separately for each season and gameweek, retained for 400 days. Once a resource
+is successfully fetched and validated, page loads, polling, and the refresh
+button reuse it for that gameweek. Only missing resources are fetched again;
+failed or incomplete responses have a 15-second retry cooldown. A full live
+refresh then fetches only bootstrap metadata, league standings, fixtures, and
+live points (four requests for a single-page league). Scores and substitutions
+are calculated from the stored squad and fresh live data, including after the
+gameweek is checked; picks are not fetched again for final reconciliation.
+
+If Redis is configured but unavailable, requests fail rather than starting
+duplicate FPL fetches. Without Redis configuration, in-memory caching is used,
+including gameweek resources; it lasts only for the server process. Redis must
+be configured in Production to share resources across instances and redeploys.
 
 Returning to a visible tab waits out the remaining polling interval when its
 data is still fresh; otherwise it requests standings from the server, which

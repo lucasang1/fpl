@@ -39,7 +39,7 @@ def _parse_event(query: dict[str, list[str]]) -> int | None:
 def get_standings(*, force: bool = False, gameweek_id: int | None = None) -> dict:
     if shared_cache.configured():
         return shared_cache.get_or_fetch(
-            f"fpl:v1:{LEAGUE_ID}:{TEAM_CARD_IMAGE}:{gameweek_id or 'current'}",
+            f"fpl:v2:{LEAGUE_ID}:{TEAM_CARD_IMAGE}:{gameweek_id or 'current'}",
             lambda: fetch_standings(gameweek_id=gameweek_id, read_snapshot=not force),
             _cache_seconds,
             force=force,

@@ -8,6 +8,8 @@ from pathlib import Path
 from typing import Any
 from urllib.request import Request, urlopen
 
+from services import shared_cache
+
 from config import (
     FPL_API_URL,
     GAMEWEEK_SNAPSHOT_DIR,
@@ -75,6 +77,58 @@ def _get_json(url: str) -> JsonObject:
     request = Request(url, headers={"User-Agent": "fpl-league-site"})
     with urlopen(request, timeout=20, context=SSL_CONTEXT) as response:
         return json.load(response)
+
+
+def _gameweek_fetcher(fetch_json, bootstrap: JsonObject, gameweek_id: int):
+    # The first deadline identifies the season even when replaying an old GW.
+    season = min(event["deadline_time"] for event in bootstrap["events"])[:4]
+
+    def fetch(url):
+        parts = url.removeprefix(FPL_API_URL).strip("/").split("/")
+        entry_id = int(parts[1])
+        resource = "profile" if len(parts) == 2 else parts[-1]
+        key = f"fpl:resources:v1:{season}:gw:{gameweek_id}:team:{entry_id}:{resource}"
+
+        def load():
+            data = fetch_json(url)
+            if resource == "picks":
+                picks = data.get("picks", []) if isinstance(data, dict) else []
+                valid = (
+                    len(picks) == 15
+                    and all(isinstance(pick, dict) and isinstance(pick.get("element"), int)
+                            for pick in picks)
+                    and len({pick.get("element") for pick in picks}) == 15
+                    and {pick.get("position") for pick in picks} == set(range(1, 16))
+                    and sum(bool(pick.get("is_captain")) for pick in picks) == 1
+                    and sum(bool(pick.get("is_vice_captain")) for pick in picks) == 1
+                    and isinstance(data.get("entry_history"), dict)
+                    and data["entry_history"].get("event") == gameweek_id
+                )
+            elif resource == "transfers":
+                valid = isinstance(data, list) and all(
+                    isinstance(item, dict)
+                    and all(field in item for field in ("event", "element_in", "element_out"))
+                    for item in data
+                )
+            elif resource == "history":
+                valid = (
+                    isinstance(data, dict)
+                    and isinstance(data.get("chips"), list)
+                    and isinstance(data.get("current"), list)
+                    and any(item.get("event") == gameweek_id for item in data["current"])
+                )
+            else:
+                valid = isinstance(data, dict) and data.get("id") == entry_id
+            if not valid:
+                raise ValueError(f"Incomplete FPL {resource} for team {entry_id}, GW {gameweek_id}")
+            if resource == "picks":
+                # Always derive substitutions from the original squad and live data.
+                data = {**data, "automatic_subs": []}
+            return data
+
+        return shared_cache.get_once(key, load)
+
+    return fetch
 
 
 def _parse_fpl_time(value: str | None) -> datetime | None:
@@ -221,10 +275,7 @@ def _fetch_badges(
 ) -> dict[int, str]:
     def fetch_badge(entry: JsonObject) -> tuple[int, str | None]:
         entry_id = entry["entry"]
-        try:
-            entry_data = fetch_json(f"{FPL_API_URL}/entry/{entry_id}/")
-        except Exception:
-            return entry_id, None
+        entry_data = fetch_json(f"{FPL_API_URL}/entry/{entry_id}/")
 
         badge_url = entry_data.get("club_badge_src")
         if badge_url and badge_url != "Pending":
@@ -259,10 +310,7 @@ def _fetch_transfer_data(
 ) -> dict[int, list[JsonObject]]:
     def fetch_transfers(entry: JsonObject) -> tuple[int, list[JsonObject]]:
         entry_id = entry["entry"]
-        try:
-            data = fetch_json(f"{FPL_API_URL}/entry/{entry_id}/transfers/")
-        except Exception:
-            data = []
+        data = fetch_json(f"{FPL_API_URL}/entry/{entry_id}/transfers/")
         return entry_id, data if isinstance(data, list) else []
 
     entries = list(entries)
@@ -277,10 +325,7 @@ def _fetch_chip_history(
 ) -> dict[int, list[JsonObject]]:
     def fetch_chips(entry: JsonObject) -> tuple[int, list[JsonObject]]:
         entry_id = entry["entry"]
-        try:
-            data = fetch_json(f"{FPL_API_URL}/entry/{entry_id}/history/")
-        except Exception:
-            data = {}
+        data = fetch_json(f"{FPL_API_URL}/entry/{entry_id}/history/")
 
         chips = data.get("chips", []) if isinstance(data, dict) else []
         if not isinstance(chips, list):
@@ -312,10 +357,7 @@ def _fetch_entry_event_data(
 ) -> dict[int, JsonObject]:
     def fetch_event_data(entry: JsonObject) -> tuple[int, JsonObject | None]:
         entry_id = entry["entry"]
-        try:
-            data = fetch_json(f"{FPL_API_URL}/entry/{entry_id}/event/{gameweek_id}/picks/")
-        except Exception:
-            return entry_id, None
+        data = fetch_json(f"{FPL_API_URL}/entry/{entry_id}/event/{gameweek_id}/picks/")
         return entry_id, data
 
     entries = list(entries)
@@ -1594,6 +1636,7 @@ def fetch_standings(
     snapshot_dir: Path | None = None,
     read_snapshot: bool = True,
 ) -> JsonObject:
+    cache_team_data = fetch_json is None
     should_use_default_snapshot_dir = fetch_json is None and snapshot_dir is None
     fetch_json = fetch_json or _get_json
     if should_use_default_snapshot_dir:
@@ -1628,10 +1671,14 @@ def fetch_standings(
             )
 
     league, entries = _fetch_league(fetch_json)
-    badges = _fetch_badges(entries, fetch_json)
-    entry_event_data = _fetch_entry_event_data(entries, gameweek["id"], fetch_json)
-    transfer_data = _fetch_transfer_data(entries, fetch_json)
-    chip_history = _fetch_chip_history(entries, gameweek["id"], fetch_json)
+    team_fetch = (
+        _gameweek_fetcher(fetch_json, bootstrap, gameweek["id"])
+        if cache_team_data else fetch_json
+    )
+    badges = _fetch_badges(entries, team_fetch)
+    entry_event_data = _fetch_entry_event_data(entries, gameweek["id"], team_fetch)
+    transfer_data = _fetch_transfer_data(entries, team_fetch)
+    chip_history = _fetch_chip_history(entries, gameweek["id"], team_fetch)
     chips = _format_chips(entry_event_data)
     standings = _format_standings(
         entries, gameweek["id"], badges, chips, entry_event_data
@@ -1655,7 +1702,7 @@ def fetch_standings(
         bootstrap["elements"],
         fixtures,
     )
-    if not gameweek.get("data_checked", gameweek.get("finished")):
+    if cache_team_data or not gameweek.get("data_checked", gameweek.get("finished")):
         _apply_live_gameweek_points(
             standings, effective_entry_event_data, live.get("elements", [])
         )

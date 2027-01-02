@@ -9,7 +9,8 @@ venv/
 env/
 
 # Test, coverage, and type-checking caches
-tests/
+tests/*
+!tests/test_gameweek_cache.py
 .pytest_cache/
 .coverage
 htmlcov/
